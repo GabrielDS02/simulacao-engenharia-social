@@ -1,0 +1,234 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#0a0e1a" />
+
+  <!-- ============ SEO ============ -->
+  <title>⚠️ Simulação Educativa | Engenharia Social</title>
+  <meta name="title" content="⚠️ Simulação Educativa | Engenharia Social" />
+  <meta name="description" content="Você acabou de clicar em um link de uma simulação educativa sobre engenharia social. Calma! Nenhum dado foi coletado. Aprenda a se proteger de golpes virtuais." />
+  <meta name="keywords" content="engenharia social, segurança da informação, phishing, simulação educativa, conscientização digital, LGPD, golpes virtuais" />
+  <meta name="author" content="Gabriel da Silva Machado" />
+  <meta name="robots" content="noindex, nofollow" />
+
+  <!-- ============ Open Graph (WhatsApp / Facebook) ============ -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://GabrielDS02.github.io/simulacao-engenharia-social/" />
+  <meta property="og:title" content="⚠️ Você clicou em um link..." />
+  <meta property="og:description" content="Calma! Foi só uma simulação educativa. Nenhum dado seu foi coletado. Aprenda a se proteger de engenharia social." />
+  <meta property="og:image" content="https://GabrielDS02.github.io/simulacao-engenharia-social/assets/og-image.png" />
+  <meta property="og:locale" content="pt_BR" />
+
+  <!-- ============ Twitter Card ============ -->
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="⚠️ Você clicou em um link..." />
+  <meta name="twitter:description" content="Calma! Foi só uma simulação educativa sobre engenharia social." />
+  <meta name="twitter:image" content="https://GabrielDS02.github.io/simulacao-engenharia-social/assets/og-image.png" />
+
+  <!-- ============ Favicon ============ -->
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="apple-touch-icon" href="assets/favicon.svg" />
+
+  <!-- ============ Fontes ============ -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;700;800&family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet" />
+
+  <!-- ============ Ícones (Font Awesome) ============ -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+  <!-- ============ CSS próprio ============ -->
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+
+<body>
+
+  <!-- Barra de progresso das cenas -->
+  <div class="progress-bar" id="progressBar"></div>
+
+  <!-- =========================================================
+       CENA 1 — TERMINAL (fachada de "hackeamento")
+       ========================================================= -->
+  <section class="scene scene--terminal is-active" id="sceneTerminal">
+    <div class="terminal">
+      <div class="terminal__bar">
+        <span class="dot dot--red"></span>
+        <span class="dot dot--yellow"></span>
+        <span class="dot dot--green"></span>
+        <span class="terminal__title">root@security — bash — 80×24</span>
+      </div>
+      <div class="terminal__body" id="terminalBody"></div>
+    </div>
+
+    <button class="skip-btn" id="skipBtn" aria-label="Pular animação">
+      <i class="fa-solid fa-forward"></i> Pular animação
+    </button>
+  </section>
+
+  <!-- =========================================================
+      CENA 2 — ALERTA (susto controlado, agora mais longo)
+      ========================================================= -->
+  <section class="scene scene--alert" id="sceneAlert">
+    <div class="alert">
+      <div class="alert__icon">⚠️</div>
+      <h1 class="glitch" data-text="ATENÇÃO!">ATENÇÃO!</h1>
+      <p class="alert__text">
+        Você acabou de clicar em um link que <strong>poderia ser malicioso!</strong>
+      </p>
+      <p class="alert__sub">Respira... temos algo para te contar. 👇</p>
+
+      <!-- NOVO: contagem regressiva visível -->
+      <p class="alert__countdown">
+        Revelando em <span id="countdown">6</span>s...
+      </p>
+    </div>
+  </section>
+
+  <!-- =========================================================
+       CENA 3 — REVELAÇÃO + CONTEÚDO EDUCATIVO
+       ========================================================= -->
+  <section class="scene scene--reveal" id="sceneReveal">
+    <div class="reveal">
+
+      <!-- Badge de simulação -->
+      <div class="badge">
+        <i class="fa-solid fa-shield-halved"></i>
+        Simulação Educativa
+      </div>
+
+      <!-- Título -->
+      <h1 class="reveal__title">
+        Calma! <span class="highlight">Nada foi coletado.</span>
+      </h1>
+      <p class="reveal__subtitle">
+        Isso foi uma <strong>simulação de engenharia social</strong>, criada para o
+        trabalho de Segurança da Informação do curso Técnico em Desenvolvimento de Sistemas.
+        <strong>Nenhum dado seu foi acessado, instalado ou armazenado.</strong>
+      </p>
+
+      <!-- Contadores (prova de que nada foi coletado) -->
+      <div class="stats">
+        <div class="stat">
+          <i class="fa-solid fa-database"></i>
+          <span class="stat__value counter" data-target="0">0</span>
+          <span class="stat__label">dados coletados</span>
+        </div>
+        <div class="stat">
+          <i class="fa-solid fa-virus-slash"></i>
+          <span class="stat__value counter" data-target="0">0</span>
+          <span class="stat__label">arquivos instalados</span>
+        </div>
+        <div class="stat">
+          <i class="fa-solid fa-eye-slash"></i>
+          <span class="stat__value counter" data-target="0">0</span>
+          <span class="stat__label">informações vazadas</span>
+        </div>
+      </div>
+
+      <!-- O que é engenharia social -->
+      <section class="block fade-in">
+        <h2 class="block__title">
+          <i class="fa-solid fa-brain"></i> O que é Engenharia Social?
+        </h2>
+        <p class="block__text">
+          Engenharia social é a arte de <strong>manipular pessoas</strong> para que elas
+          revelem informações confidenciais ou executem ações perigosas — como clicar em
+          links suspeitos, baixar arquivos infectados ou entregar senhas. Diferente de um
+          ataque técnico, aqui o alvo é a <strong>confiança, a curiosidade e as emoções humanas</strong>.
+          É por isso que os golpes costumam usar urgência, prêmios falsos, medo ou
+          mensagens de pessoas conhecidas.
+        </p>
+      </section>
+
+      <!-- 5 dicas -->
+      <section class="block fade-in">
+        <h2 class="block__title">
+          <i class="fa-solid fa-shield-heart"></i> 5 dicas para não cair em golpes
+        </h2>
+
+        <div class="tips">
+          <article class="tip">
+            <div class="tip__number">01</div>
+            <i class="fa-solid fa-clock tip__icon"></i>
+            <h3>Desconfie da urgência</h3>
+            <p>Golpes usam pressa para você não pensar. Se a mensagem diz "clique agora" ou "é sua última chance", pare e respire.</p>
+          </article>
+
+          <article class="tip">
+            <div class="tip__number">02</div>
+            <i class="fa-solid fa-user-check tip__icon"></i>
+            <h3>Verifique o remetente</h3>
+            <p>Confira o e-mail, telefone e nome de quem enviou. Golpistas se passam por amigos, bancos e lojas com pequenas alterações.</p>
+          </article>
+
+          <article class="tip">
+            <div class="tip__number">03</div>
+            <i class="fa-solid fa-link tip__icon"></i>
+            <h3>Passe o mouse sobre o link</h3>
+            <p>Antes de clicar, veja o endereço real que aparece. Se não bater com o site oficial, não clique.</p>
+          </article>
+
+          <article class="tip">
+            <div class="tip__number">04</div>
+            <i class="fa-solid fa-user-secret tip__icon"></i>
+            <h3>Não clique em links de desconhecidos</h3>
+            <p>Mesmo que pareçam inofensivos. O link mais inocente pode esconder uma armadilha.</p>
+          </article>
+
+          <article class="tip">
+            <div class="tip__number">05</div>
+            <i class="fa-solid fa-lock tip__icon"></i>
+            <h3>Ative a verificação em duas etapas</h3>
+            <p>Ela protege suas contas mesmo se sua senha vazar. É a camada extra que todo mundo deveria ter.</p>
+          </article>
+
+          <article class="tip tip--bonus">
+            <div class="tip__number">★</div>
+            <i class="fa-solid fa-lightbulb tip__icon"></i>
+            <h3>Bônus: na dúvida, não clique</h3>
+            <p>Vá direto ao site oficial digitando o endereço no navegador. É o hábito mais seguro que existe.</p>
+          </article>
+        </div>
+      </section>
+
+      <!-- CTA formulário -->
+      <section class="cta fade-in">
+        <h2 class="cta__title">Ajude na pesquisa 🎓</h2>
+        <p class="cta__text">
+          Sua reação é <strong>anônima e voluntária</strong>. Leva menos de 1 minuto
+          e ajuda a entender como as pessoas reagem a esse tipo de golpe.
+        </p>
+        <a
+          class="btn"
+          href="https://forms.gle/pmWSaMxVFhH39uHz5"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <i class="fa-solid fa-clipboard-question"></i>
+          Responder pesquisa anônima
+        </a>
+      </section>
+
+      <!-- Footer -->
+      <footer class="footer fade-in">
+        <p>
+          Trabalho de <strong>Segurança da Informação</strong> • Técnico em Desenvolvimento de Sistemas
+        </p>
+        <p class="footer__small">
+          <i class="fa-solid fa-lock"></i>
+          Em conformidade com a LGPD. Nenhum dado pessoal foi coletado, armazenado ou compartilhado.
+        </p>
+      </footer>
+
+    </div>
+  </section>
+
+  <!-- Biblioteca de confete (leve, via CDN) -->
+  <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
+
+  <!-- JS próprio -->
+  <script src="js/script.js"></script>
+</body>
+</html>
