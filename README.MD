@@ -45,9 +45,9 @@ Demonstrar, na prática, como a **engenharia social** explora a curiosidade, a c
 
 ## 🚀 Demonstração
 
-🔗 **Acesse a página:** [https://GabrielDS02.github.io/simulacao-engenharia-social/](https://GabrielDS02.github.io/simulacao-engenharia-social/)
+🔗 **Acesse a página:** [https://gabrields02.github.io/simulacao-engenharia-social/](https://gabrields02.github.io/simulacao-engenharia-social/)
 
-> ⚠️ Substitua `SEU-USUARIO` pelo seu usuário do GitHub após publicar.
+📄 **Relatório completo:** [docs/relatorio.md](docs/relatorio.md) · [docs/relatorio.pdf](docs/relatorio.pdf)
 
 ---
 
@@ -57,7 +57,8 @@ Demonstrar, na prática, como a **engenharia social** explora a curiosidade, a c
 simulacao-engenharia-social/
 │
 ├── index.html              ← página principal (3 cenas)
-├── README.md               ← este arquivo
+├── README.MD               ← este arquivo
+├── LICENSE                 ← licença do projeto
 │
 ├── css/
 │   └── style.css           ← estilos + animações + responsivo
@@ -66,10 +67,13 @@ simulacao-engenharia-social/
 │   └── script.js           ← lógica das cenas, barra de progresso, contadores
 │
 ├── assets/
-│   └── favicon.svg         ← ícone do site
+│   ├── favicon.svg         ← ícone do site
+│   └── og-image.png        ← imagem de pré-visualização do link
 │
 └── docs/
-    └── relatorio.md        ← esqueleto do relatório final
+    ├── relatorio.md        ← relatório final (Markdown)
+    ├── relatorio.pdf       ← relatório final (PDF)
+    └── img/                ← gráficos do Google Forms e do Short.io
 ```
 
 ---
@@ -183,19 +187,106 @@ O script usa `navigator.userAgent` apenas para **exibir na tela** o tipo de disp
 
 ## 📊 Resultados da simulação
 
-> 📝 Preencha esta seção após a coleta de dados.
+A simulação foi aplicada entre **09/12/2026 e 11/12/2026** com participantes voluntários e previamente autorizados. Todos os dados abaixo são **anônimos e agregados**.
+
+### Alcance
 
 | Métrica | Valor |
 |---|---|
-| Participantes que receberam a mensagem | — |
-| Participantes que clicaram no link | — |
-| **Taxa de cliques** | —% |
-| Reações coletadas (formulário anônimo) | — |
-| Sentiu medo? | —% não / —% pouco / —% muito |
-| Verificou o link antes? | —% sim / —% não |
-| Clica em links assim no dia a dia? | —% sempre / —% às vezes / —% nunca |
+| Participantes que receberam a mensagem | ≈ 30 |
+| Cliques totais no link (Short.io) | 27 |
+| Cliques humanos (sem robôs e pré-visualizações) | 23 |
+| **Taxa de cliques** (23 ÷ 30) | **≈ 77%** |
+| Respostas ao formulário anônimo | 5 |
+| Acessos pelo celular | 91% (21 de 23) |
 
-**Reflexão:** *(a ser escrita no relatório final — análise do comportamento dos participantes e da importância da segurança da informação)*
+> O Short.io conta cliques, e não pessoas únicas. Por isso a taxa de ≈ 77% é o valor máximo.
+
+<p align="center">
+  <img src="docs/img/shortio-cliques-totais.png" alt="Cliques totais e humanos no Short.io" width="800">
+</p>
+
+<p align="center">
+  <img src="docs/img/shortio-cliques-por-dia.png" alt="Cliques por dia no Short.io" width="800"><br>
+  <em>Praticamente todos os cliques aconteceram em 09/12/2026, dia do envio das mensagens.</em>
+</p>
+
+### Perfil dos acessos
+
+| Sistema operacional | Cliques | | Navegador | Cliques |
+|---|---|---|---|---|
+| Android | 11 (47,8%) | | Mobile Safari | 10 (43,5%) |
+| iOS | 10 (43,5%) | | Chrome Mobile | 9 (39,1%) |
+| Windows | 2 (8,7%) | | Chrome | 2 (8,7%) |
+| | | | Samsung Internet | 2 (8,7%) |
+
+- 📍 **100% dos cliques** vieram de Belo Horizonte (Brasil): o link circulou só entre os convidados
+- 🔗 Apenas 2 cliques tiveram referenciador (app do Google); os demais vieram direto de apps de mensagem
+
+<p align="center">
+  <img src="docs/img/shortio-cidades-paises.png" alt="Cidades e países" width="800">
+</p>
+
+<p align="center">
+  <img src="docs/img/shortio-sistemas-navegadores.png" alt="Sistemas operacionais e navegadores" width="800">
+</p>
+
+<p align="center">
+  <img src="docs/img/shortio-referenciadores.png" alt="Referenciadores" width="800">
+</p>
+
+### Reações (formulário anônimo — 5 respostas)
+
+| Pergunta | Resultado |
+|---|---|
+| Como se sentiu ao ver a tela de "ataque"? | 20% não se assustou / 40% um pouco / 40% bastante |
+| Verificou o link antes de clicar? | 20% sim / 40% não, confiou no remetente / 40% não, foi pela curiosidade |
+| Clica em links assim no dia a dia? | 20% sempre / 0% às vezes / 40% nunca / 40% "vou repensar depois disso" |
+
+<p align="center">
+  <img src="docs/img/forms-q1-achou-que-era.png" alt="Você clicou no link achando que era o quê?" width="600">
+</p>
+
+<p align="center">
+  <img src="docs/img/forms-q2-susto.png" alt="Como você se sentiu ao ver a tela de ataque?" width="600">
+</p>
+
+<p align="center">
+  <img src="docs/img/forms-q3-verificou-link.png" alt="Antes de clicar, você verificou o endereço do link?" width="600">
+</p>
+
+<p align="center">
+  <img src="docs/img/forms-q4-habito.png" alt="Você costuma clicar em links assim no dia a dia?" width="600">
+</p>
+
+<p align="center">
+  <img src="docs/img/forms-q5-aprendizado.png" alt="O que você aprendeu com essa simulação?" width="600">
+</p>
+
+<details>
+<summary>📋 Ver planilha de respostas (anônima)</summary>
+
+<p align="center">
+  <img src="docs/img/forms-planilha-respostas.png" alt="Planilha de respostas do formulário" width="900">
+</p>
+
+<p align="center">
+  <img src="docs/img/forms-planilha-aprendizado.png" alt="Planilha de respostas sobre aprendizado" width="900">
+</p>
+
+</details>
+
+### 💭 Reflexão
+
+- **80% dos respondentes não verificaram o link** antes de clicar: metade confiou no remetente e metade foi pela curiosidade.
+- Dois participantes **desconfiaram** ("Golpe", "Achei o link estranho de primeira") e **clicaram mesmo assim**. A curiosidade venceu a suspeita.
+- **40% disseram que "nunca" clicam** em links assim, mas clicaram neste. É o viés de otimismo: as pessoas se acham menos vulneráveis do que são.
+- **91% dos acessos foram pelo celular**, onde não dá para "passar o mouse" sobre o link e ver o endereço real.
+- O susto foi breve (6 segundos) e seguido da explicação imediata. **Todos os respondentes relataram algum aprendizado**, e 40% disseram que vão repensar o hábito de clicar em links.
+
+> *"Aprendi que posso ser roubado bem fácil pela minha ingenuidade, irei parar de clicar nesses links suspeitos."* — participante anônimo
+
+A experiência confirma que **a conscientização do usuário é a principal defesa contra a engenharia social**. A análise completa está no [relatório](docs/relatorio.md).
 
 ---
 
@@ -210,14 +301,17 @@ O script usa `navigator.userAgent` apenas para **exibir na tela** o tipo de disp
 
 ---
 
-## 👨‍💻 Autor
+## 👨‍💻 Autores
 
-**Gabriel da Silva Machado**
+- **Gabriel da Silva Machado** — GitHub: [@GabrielDS02](https://github.com/GabrielDS02)
+- **João Paulo Ferreira**
 
-- Curso: Técnico em Desenvolvimento de Sistemas
-- Disciplina: Segurança da Informação
-- Instituição: [Nome da instituição]
-- GitHub: [@GabrielDS02](https://github.com/GabrielDS02)
+| | |
+|---|---|
+| **Curso** | Técnico em Desenvolvimento de Sistemas |
+| **Disciplina** | Segurança da Informação |
+| **Instituição** | Proz Educação Venda Nova |
+| **Professora** | Barbara Almeida |
 
 ---
 
@@ -229,7 +323,7 @@ Este projeto foi desenvolvido para fins **exclusivamente educacionais**. É proi
 
 ## 🙏 Agradecimentos
 
-- À professora da disciplina, pela orientação e autorização da simulação
+- À professora Barbara Almeida, pela orientação e autorização da simulação
 - Aos participantes voluntários, pela colaboração e pelas reações coletadas
 - A todas as pessoas que se dedicam a tornar a internet um lugar mais seguro
 
